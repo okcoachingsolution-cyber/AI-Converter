@@ -1,0 +1,8 @@
+{
+  "name": "P2I Converter",
+  "description": "Transform confrontational statements into collaborative interests using the Harvard Negotiation framework.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
